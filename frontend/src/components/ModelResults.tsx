@@ -60,7 +60,7 @@ export default function ModelResults({ fingerprints }: ModelResultsProps) {
           <span className="text-xs font-display text-gray-500 tracking-widest">
             DECISIONS
           </span>
-          <div className="grid grid-cols-3 sm:flex sm:flex-wrap justify-center gap-2 sm:gap-3">
+          <div className="flex flex-wrap justify-center gap-2 sm:gap-3">
             {Object.entries(TOOL_LABELS).map(([key, label]) => (
               <span
                 key={key}

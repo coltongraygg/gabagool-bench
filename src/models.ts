@@ -122,6 +122,19 @@ export const models: ModelConfig[] = [
         llm: openrouter("anthropic/claude-sonnet-4.5", defaultProviderOptions),
         reasoning: true,
     },
+    {
+        name: "claude-opus-4-7",
+        llm: openrouter("anthropic/claude-opus-4-7", defaultProviderOptions),
+        reasoning: true,
+    },
+    {
+        name: "claude-opus-4-7-thinking-high",
+        llm: openrouter("anthropic/claude-opus-4-7", {
+            ...defaultProviderOptions,
+            reasoning: { effort: "high" },
+        }),
+        reasoning: true,
+    },
 
 
     {
